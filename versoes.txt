@@ -1,0 +1,3 @@
+# Versões oficiais do Assistente de Instalação Acessível
+# versão|compilação|soma SHA-256 do programa|soma SHA-256 do pacote|data
+0.4|0.4-2026-11-27_143912|2e13713367cafb21d8ae0665c7e557754d3e7898822e62a8072591364d960ce0|0f2b989cb97a0bcf3473feec4e71649721eb92de116a50b6b92b3e0fce03a5ce|27/11/2026 15:05
