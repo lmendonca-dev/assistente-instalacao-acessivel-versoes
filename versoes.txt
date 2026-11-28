@@ -2,3 +2,4 @@
 # versão|compilação|soma SHA-256 do programa|soma SHA-256 do pacote|data
 0.4|0.4-2026-11-27_143912|2e13713367cafb21d8ae0665c7e557754d3e7898822e62a8072591364d960ce0|0f2b989cb97a0bcf3473feec4e71649721eb92de116a50b6b92b3e0fce03a5ce|27/11/2026 15:05
 0.4|0.4-2026-11-27_214148|fd0e6baac7a9b771cdd13d0936bac4540a91edf9c804deb0c5cfd43b594aae5d|2e28342beb15a3b1132c512de0fcda77136ab5747107706e6e010b1448af5834|27/11/2026 22:11|https://github.com/lmendonca-dev/assistente-instalacao-acessivel-versoes/releases/download/v0.4-2026-11-27_214148/AssistenteInstalacaoAcessivel-0.4.zip
+0.4|0.4-2026-11-27_223844|2061e9b1fb7fb68a24b02a810153b372726ff434575fb057d2ae1e2ee583e843|32ca31def9aaae5426e563059bf0af2dd71c47230f94cb2883b5527bb8054a26|27/11/2026 23:08|https://github.com/lmendonca-dev/assistente-instalacao-acessivel-versoes/releases/download/v0.4-2026-11-27_223844/AssistenteInstalacaoAcessivel-0.4.zip
