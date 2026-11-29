@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistente de Instalação Acessível</title>
+<meta name="description" content="Programa gratuito para Windows que ajuda pessoas cegas a instalar, atualizar e desinstalar programas com o leitor de tela.">
+<style>
+:root { --fundo: #ffffff; --texto: #1a1a1a; --link: #0b4fa3; --destaque: #fff4c2; --borda: #8a6d00; }
+@media (prefers-color-scheme: dark) {
+  :root { --fundo: #121212; --texto: #f2f2f2; --link: #8cc4ff; --destaque: #2e2700; --borda: #e0c040; }
+}
+html { font-size: 112.5%; }
+body { margin: 0 auto; max-width: 46rem; padding: 1rem; background: var(--fundo); color: var(--texto); font-family: "Segoe UI", Arial, sans-serif; line-height: 1.6; }
+a { color: var(--link); }
+a:focus, a:hover { outline: 3px solid var(--borda); outline-offset: 2px; }
+h1 { font-size: 1.8rem; line-height: 1.25; }
+h2 { font-size: 1.35rem; margin-top: 2rem; }
+.aviso { background: var(--destaque); border-left: 6px solid var(--borda); padding: 0.75rem 1rem; }
+.baixar { display: inline-block; font-size: 1.2rem; font-weight: bold; padding: 0.6rem 1rem; border: 3px solid var(--link); border-radius: 6px; text-decoration: none; }
+footer { margin-top: 3rem; font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<header>
+<h1>Assistente de Instalação Acessível</h1>
+<p>Um programa gratuito para Windows que ajuda pessoas cegas a instalar, atualizar e desinstalar programas e a cuidar do computador, usando o leitor de tela. Funciona com o NVDA, o JAWS e o Narrador do Windows.</p>
+</header>
+
+<main>
+<p class="aviso">Esta é uma versão de testes. O assistente já é usado por um grupo de testadores, mas ainda pode ter falhas. Suas sugestões e relatos ajudam a melhorar o programa.</p>
+
+<h2>O que ele faz</h2>
+<ul>
+<li>Busca programas pelo nome, mesmo digitado com erro ou separado, como "team talk" ou "libre office".</li>
+<li>Instala, atualiza e desinstala programas sem usar o terminal, pelos catálogos oficiais: o winget e a Microsoft Store, da Microsoft, e também o Chocolatey e o Scoop.</li>
+<li>Traz uma lista pronta de programas por categoria, como acessibilidade e governo e certificado digital.</li>
+<li>Coloca vários programas numa fila e avisa o andamento pelo leitor de tela.</li>
+<li>Mostra os dados do computador e ajuda a procurar drivers.</li>
+<li>Confere a si mesmo, grava um diagnóstico para quem dá suporte e se atualiza sozinho.</li>
+</ul>
+
+<h2>Baixar</h2>
+<p><a class="baixar" href="https://github.com/lmendonca-dev/assistente-instalacao-acessivel-versoes/releases/latest/download/AssistenteInstalacaoAcessivel-0.4.zip">Baixar o Assistente de Instalação Acessível, versão 0.4 (arquivo .zip, cerca de 1,3 MB)</a></p>
+<p>O download é gratuito e não pede cadastro.</p>
+
+<h2>Como começar</h2>
+<ol>
+<li>Extraia todo o arquivo .zip para uma pasta, por exemplo Documentos. Não abra o programa de dentro do .zip.</li>
+<li>Abra o arquivo AssistenteInstalacaoAcessivel.exe, dentro da pasta extraída.</li>
+<li>Se o Windows mostrar "O Windows protegeu o computador", ative "Mais informações" e depois "Executar assim mesmo". Esse aviso aparece porque o programa é novo e ainda não tem assinatura digital.</li>
+<li>Pressione F1 para a ajuda completa, Control+F1 para a lista de atalhos e Shift+F1 para ouvir os atalhos principais.</li>
+</ol>
+<p>Não precisa instalar: o programa roda direto da pasta. Mantenha juntos o programa, o arquivo AssistenteInstalacaoAcessivel.exe.config e as pastas Documentação e nvda.</p>
+
+<h2>Em qual Windows funciona</h2>
+<ul>
+<li>Windows 11 e Windows 10 versão 1809 ou mais nova: tudo funciona.</li>
+<li>Windows 10 antes da 1809: o assistente abre e explica como atualizar o Windows, de graça.</li>
+<li>Windows 7, 8 e 8.1: abre, fala e explica; a instalação de programas nesses sistemas chega numa próxima versão. Precisa do <a href="https://dotnet.microsoft.com/download/dotnet-framework/net48">.NET Framework 4.8, da Microsoft</a>.</li>
+<li>Windows XP e Vista: não funciona.</li>
+</ul>
+
+<h2>Atualizações</h2>
+<p>O assistente se atualiza sozinho. Quando houver uma versão nova, ele pergunta se você quer atualizar. Com o Sim, ele baixa desta página, confere se a versão é a original, fecha e abre de novo. Suas opções, a fila e os históricos continuam. Para isso funcionar, deixe o programa dentro da pasta dele.</p>
+
+<h2>Cópia original</h2>
+<p>Você pode usar o assistente em quantos computadores quiser e repassar o pacote original, sem mudanças e de graça. O próprio assistente confere, por esta página, se a cópia é a original e avisa se ela foi modificada. Na dúvida, baixe sempre daqui.</p>
+
+<h2>Sugestões e problemas</h2>
+<p>Dentro do assistente, pressione Control+Shift+S para relatar um teste ou mandar uma sugestão. A janela do relato faz poucas perguntas, junta o diagnóstico e oferece abrir o <a href="https://wa.me/554431371057">WhatsApp de sugestões</a>. Nada é enviado sem você.</p>
+
+<h2>Licença e privacidade</h2>
+<p>O assistente é gratuito. Não pode ser vendido nem alterado, e não é permitido tentar obter o código do programa. As condições completas estão no arquivo LICENCA.txt, dentro do pacote.</p>
+<p>O assistente não coleta nem envia dados pessoais: as opções, os kits e os registros ficam só no seu computador. Na busca da Microsoft Store, o texto digitado vai também para o site da loja, como em qualquer busca nela.</p>
+</main>
+
+<footer>
+<p>Idealizado por Luiz Antonio Mendonça. Todos os direitos reservados.</p>
+<p>O nome do programa ainda pode mudar até a versão final.</p>
+</footer>
+</body>
+</html>
