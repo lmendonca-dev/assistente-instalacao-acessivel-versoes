@@ -1,0 +1,7 @@
+# Correções do winget para o Assistente de Instalação Acessível
+# Carimbada com a chave do autor (correcoes.txt.carimbo). O assistente lê uma vez por dia; sem o carimbo certo, ignora.
+#   igual|winget:ID|winget:OUTRO-ID     os dois IDs são o mesmo programa
+#   por-cima|ID-do-EXE|ID-do-MSI          o instalador oficial atualiza por cima do que está instalado
+#   trocar|ID-velho|ID-novo               o programa da lista do assistente mudou de ID no catálogo
+igual|winget:Google.Chrome|winget:Google.Chrome.EXE
+por-cima|Google.Chrome.EXE|Google.Chrome
